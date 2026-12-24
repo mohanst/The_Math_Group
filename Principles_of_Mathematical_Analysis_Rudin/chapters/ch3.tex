@@ -24,7 +24,7 @@
   The set of all points $p_n$ ($n=1, 2, 3, \dots$) is the range of
   the sequence. The range of a sequence may be a finite set, or it
   may be infinite. The sequence $\sequence{p}$ is said to be bounded
-  if its range is bounded (\autoref{def:chap2:bounded_set}).
+  if its range is bounded (\cref{def:chap2:bounded_set}).
   As examples, consider the following sequences of complex numbers
   (i.e., $X = \R^2 = \C$):
   (a) If $s_n = 1/n$, then $\lim_{n \to \infty} s_n = 0$. The range
@@ -65,7 +65,7 @@
   $s_n \ne 0$ ($n=1, 2, 3, \dots$) and $s \ne 0$.
   These statements are also true if $\sequence{s}$, $\sequence{t}$
   are sequences in $\R^k$, and sums and products are interpreted as
-  vector sums and inner products (\autoref{def:chap1:euclidean_k_space}).
+  vector sums and inner products (\cref{def:chap1:euclidean_k_space}).
   % Proof Omitted (uses triangle inequality from Thm 1.33/1.37 and
   % boundedness from Thm 3.2)
 \end{theorem}
@@ -166,7 +166,7 @@
   points $p_N, p_{N+1}, p_{N+2}, \dots$, it is clear from the two
   preceding definitions that $\sequence{p}$ is a Cauchy sequence if and only if
   \[ \lim_{N \to \infty} \text{diam } E_N = 0. \]
-  A set E is bounded (\autoref{def:chap2:bounded_set}) if and only if
+  A set E is bounded (\cref{def:chap2:bounded_set}) if and only if
   its diameter is finite.
 \end{definition}
 
@@ -175,14 +175,14 @@
   (a) If $\overline{E}$ is the closure of a set E in a metric space
   X, then $\text{diam } \overline{E} = \text{diam } E$.
   (b) If $K_n$ is a sequence of compact sets in X
-  (\autoref{def:chap2:compact_set}) such that $K_n \supset K_{n+1}$
+  (\cref{def:chap2:compact_set}) such that $K_n \supset K_{n+1}$
   ($n=1, 2, 3, \dots$) and if $\lim_{n \to \infty} \text{diam } K_n =
   0$, then $\bigcap_{n=1}^\infty K_n$ contains exactly one point.
   (c) In any metric space X, every convergent sequence is a Cauchy sequence.
   (d) If X is a compact metric space and if $\sequence{p}$ in X is a
   Cauchy sequence, then $\sequence{p}$ converges to some point of X.
   (e) In $\R^k$, every Cauchy sequence converges.
-  (Compare (e) with \autoref{thm:chap3:completeness_Rk}.)
+  (Compare (e) with \cref{thm:chap3:completeness_Rk}.)
   % Proof Omitted
 \end{theorem}
 
@@ -191,8 +191,8 @@
   A metric space X in which every Cauchy sequence converges is said
   to be \emph{complete}.
   Note: All compact metric spaces are complete
-  (\autoref{thm:chap3:cauchy_props}(d)). $\R^k$ is complete
-  (\autoref{thm:chap3:cauchy_props}(e)). A nonempty subset of a
+  (\cref{thm:chap3:cauchy_props}(d)). $\R^k$ is complete
+  (\cref{thm:chap3:cauchy_props}(e)). A nonempty subset of a
   complete space may fail to be complete (e.g., the segment (0,1) in $\R^1$).
 \end{definition}
 
@@ -203,7 +203,7 @@
 \begin{theorem}[Completeness of Rk, Subspaces] % Theorem 3.14
   \label{thm:chap3:completeness_Rk}
   (a) Euclidean spaces $\R^k$ are complete metric spaces. (This
-  follows from \autoref{thm:chap3:cauchy_props}(e).)
+  follows from \cref{thm:chap3:cauchy_props}(e).)
   (b) A subspace Y of a complete metric space X is complete if and
   only if Y is closed.
   % Proof Omitted
@@ -226,12 +226,12 @@
   \label{def:chap3:lim_sup_inf}
   Let $\sequence{s}$ be a sequence of real numbers. Let E be the set
   of numbers x (in the extended real number system
-  \autoref{def:chap1:extended_real_numbers}) such that $s_{n_k} \to
+  \cref{def:chap1:extended_real_numbers}) such that $s_{n_k} \to
   x$ for some subsequence $\sequence{s \circ n}$. This set E contains
   all subsequential limits as defined in
-  \autoref{def:chap3:subsequence_sublimit}, plus possibly the
+  \cref{def:chap3:subsequence_sublimit}, plus possibly the
   elements $+\infty$, $-\infty$.
-  We now recall \autoref{thm:chap3:bounded_seq_lim_sup_inf_exist} and define
+  We now recall \cref{thm:chap3:bounded_seq_lim_sup_inf_exist} and define
   \begin{align*}
     s^* &= \sup E \\
     s_* &= \inf E
@@ -377,13 +377,13 @@ We shall now compute the limits of some sequences which occur frequently.
   \label{ex:chap3:p_series}
   Consider the convergence of $\sum \frac{1}{n^p}$.
   If $p \le 0$, the terms do not tend to 0
-  (\autoref{thm:chap3:special_limits}(a)), so the series diverges
-  (\autoref{thm:chap3:term_test_divergence}).
+  (\cref{thm:chap3:special_limits}(a)), so the series diverges
+  (\cref{thm:chap3:term_test_divergence}).
   If $p > 0$, the terms $1/n^p$ decrease monotonically. We can use
-  the condensation test (\autoref{thm:chap3:cauchy_condensation}). We look at
+  the condensation test (\cref{thm:chap3:cauchy_condensation}). We look at
   \[ \sum_{k=0}^\infty 2^k \frac{1}{(2^k)^p} = \sum_{k=0}^\infty 2^k
   (2^{-p})^k = \sum_{k=0}^\infty (2^{1-p})^k. \]
-  This is a geometric series (\autoref{thm:chap3:geometric_series})
+  This is a geometric series (\cref{thm:chap3:geometric_series})
   which converges if and only if $2^{1-p} < 1$, which happens if and
   only if $1-p < 0$, i.e., $p>1$.
   Conclusion: $\sum \frac{1}{n^p}$ converges if $p>1$ and diverges if $p \le 1$.
@@ -462,7 +462,7 @@ We shall now compute the limits of some sequences which occur frequently.
   (c) Consider $\sum 1/n$ (harmonic series). Ratio test:
   $\frac{1/(n+1)}{1/n} = \frac{n}{n+1} \to 1$. Inconclusive. Root
   test: $\sqrt[n]{1/n} = 1/\sqrt[n]{n} \to 1$. Inconclusive. (We know
-  it diverges from \autoref{ex:chap3:p_series}).
+  it diverges from \cref{ex:chap3:p_series}).
   (d) Consider $\sum (-1)^n / n$. Fails absolute convergence tests.
   (Alternating series test applies, see later).
   (e) Consider $1/2 + 1/3 + 1/2^2 + 1/3^2 + 1/2^3 + 1/3^3 + \dots$.
@@ -497,9 +497,9 @@ We shall now compute the limits of some sequences which occur frequently.
   If the sequence $\{\abs{a_{n+1}/a_n}\}$ converges, then its limit
   is equal to $\lim \sqrt[n]{\abs{a_n}}$ (if this limit exists; the
   theorem implies it often does when the ratio limit exists).
-  \autoref{thm:chap3:root_ratio_comparison} shows that the root test
-  (\autoref{thm:chap3:root_test}) is more general than the ratio test
-  (\autoref{thm:chap3:ratio_test}).
+  \cref{thm:chap3:root_ratio_comparison} shows that the root test
+  (\cref{thm:chap3:root_test}) is more general than the ratio test
+  (\cref{thm:chap3:ratio_test}).
   % Statement combined from Rudin's text around Thm 3.37.
 \end{theorem}
 
@@ -529,7 +529,7 @@ We shall now compute the limits of some sequences which occur frequently.
 
 \begin{example}[Radius of Convergence Examples] % Examples following Thm 3.39
   \label{ex:chap3:radius_convergence_examples}
-  Let us apply \autoref{thm:chap3:radius_convergence} to the following series:
+  Let us apply \cref{thm:chap3:radius_convergence} to the following series:
   (a) $\sum n^n z^n$. Here $c_n = n^n$. $\sqrt[n]{\abs{c_n}} = n \to
   \infty$. So $\alpha = \infty$, $R=0$. The series converges only for $z=0$.
   (b) $\sum \frac{z^n}{n!}$. Here $c_n = 1/n!$. We know $n! \approx
@@ -537,12 +537,12 @@ We shall now compute the limits of some sequences which occur frequently.
   \approx \frac{e}{n} (2\pi n)^{-1/(2n)} \to 0$. Alternatively, using
   the ratio $\abs{c_{n+1}/c_n} = \frac{1/(n+1)!}{1/n!} =
   \frac{1}{n+1} \to 0$. Since the ratio limit is 0, the root limit is
-  also 0 (\autoref{thm:chap3:limit_relation_tests}). So $\alpha = 0$,
+  also 0 (\cref{thm:chap3:limit_relation_tests}). So $\alpha = 0$,
   $R=+\infty$. The series converges for all $z \in \C$.
   (c) $\sum z^n$. Here $c_n = 1$. $\sqrt[n]{\abs{c_n}} = 1 \to 1$. So
   $\alpha = 1$, $R=1$. The series converges if $\abs{z} < 1$,
   diverges if $\abs{z} > 1$. (This is the geometric series,
-  \autoref{thm:chap3:geometric_series}).
+  \cref{thm:chap3:geometric_series}).
   (d) $\sum \frac{z^n}{n}$. Here $c_n = 1/n$. $\sqrt[n]{\abs{c_n}} =
   1/\sqrt[n]{n} \to 1$. So $\alpha=1$, $R=1$. Converges if $\abs{z} <
   1$, diverges if $\abs{z} > 1$. (Convergence on the circle
@@ -551,7 +551,7 @@ We shall now compute the limits of some sequences which occur frequently.
   $\sqrt[n]{\abs{c_n}} = (1/\sqrt[n]{n})^2 \to 1^2 = 1$. So
   $\alpha=1$, $R=1$. Converges if $\abs{z} < 1$, diverges if $\abs{z}
   > 1$. (Converges absolutely on $\abs{z}=1$ by comparison with
-  p-series, \autoref{ex:chap3:p_series}).
+  p-series, \cref{ex:chap3:p_series}).
 \end{example}
 
 % --- End of missing examples ---
@@ -644,7 +644,7 @@ We shall now compute the limits of some sequences which occur frequently.
   \label{thm:chap3:mertens_cauchy_product}
   Suppose
   (a) $\sum_{n=0}^\infty a_n$ converges absolutely
-  (\autoref{def:chap3:abs_cond_convergence}),
+  (\cref{def:chap3:abs_cond_convergence}),
   (b) $\sum_{n=0}^\infty a_n = A$,
   (c) $\sum_{n=0}^\infty b_n = B$,
   (d) $c_n = \sum_{k=0}^n a_k b_{n-k}$ ($n = 0, 1, 2, \dots$).

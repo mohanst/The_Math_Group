@@ -94,7 +94,7 @@
   Since $f_n(0) = 0$, we have $f(0)=0$. For $x \ne 0$, the last
   series in \eqref{eq:chap7:series_limit_func} is a convergent
   geometric series with sum $x^2 / (1 - 1/(1+x^2)) = x^2 /
-  (x^2/(1+x^2)) = 1+x^2$ (compare \autoref{thm:chap3:geometric_series}). Hence
+  (x^2/(1+x^2)) = 1+x^2$ (compare \cref{thm:chap3:geometric_series}). Hence
   \begin{equation} \label{eq:chap7:series_limit_result}
     f(x) =
     \begin{cases} 0 & (x=0), \\ 1+x^2 & (x \ne 0),
@@ -148,7 +148,7 @@
   \end{equation}
   For $0 < x \le 1$, we have
   \[ \lim_{n \to \infty} f_n(x) = 0, \]
-  by \autoref{thm:chap3:special_limits}(d) (since $0 \le 1-x^2 < 1$).
+  by \cref{thm:chap3:special_limits}(d) (since $0 \le 1-x^2 < 1$).
   Since $f_n(0)=0$, we see that
   \begin{equation} \label{eq:chap7:integral_limit_pointwise}
     \lim_{n \to \infty} f_n(x) = 0 \quad (0 \le x \le 1).
@@ -188,7 +188,7 @@
   \end{equation}
   for all $x \in E$.
   It is clear that every uniformly convergent sequence is pointwise
-  convergent (\autoref{def:chap7:pointwise_convergence}). Quite
+  convergent (\cref{def:chap7:pointwise_convergence}). Quite
   explicitly, the difference between the two concepts is this: If
   $\sequence{f}$ converges pointwise on E, then there exists a
   function f such that, for every $\epsilon > 0$, and for every $x
@@ -264,7 +264,7 @@
   If $\sequence{f}$ is a sequence of continuous functions on E, and
   if $f_n \to f$ uniformly on E, then f is continuous on E.
   (This very important result is an immediate corollary of
-  \autoref{thm:chap7:limit_interchange_functions}.)
+  \cref{thm:chap7:limit_interchange_functions}.)
   % Proof Omitted
 \end{theorem}
 
@@ -294,7 +294,7 @@
   If X is a metric space, $\contfunc{X}$ will denote the set of all
   complex-valued, continuous, bounded functions with domain X.
   [Note that boundedness is redundant if X is compact
-  (\autoref{thm:chap4:image_compact_is_compact} Corollary).] Thus
+  (\cref{thm:chap4:image_compact_is_compact} Corollary).] Thus
   $\contfunc{X}$ consists of all complex continuous functions on X if
   X is compact.
   We associate with each $f \in \contfunc{X}$ its supremum norm
@@ -308,7 +308,7 @@
   If we define the distance between $f \in \contfunc{X}$ and $g \in
   \contfunc{X}$ to be $\norm{f-g}$, it follows that Axioms 2.15 for a
   metric are satisfied. We have thus made $\contfunc{X}$ into a metric space.
-  \autoref{thm:chap7:uniform_conv_sup_norm} can be rephrased as follows:
+  \cref{thm:chap7:uniform_conv_sup_norm} can be rephrased as follows:
   A sequence $\sequence{f}$ converges to f with respect to the metric
   of $\contfunc{X}$ if and only if $f_n \to f$ uniformly on X.
   Accordingly, closed subsets of $\contfunc{X}$ are sometimes called
@@ -319,7 +319,7 @@
 \begin{theorem}[Completeness of C(X)] % Theorem 7.15 from Ch 7 PDF
   \label{thm:chap7:completeness_C_X}
   The metric space $\contfunc{X}$ defined in
-  \autoref{def:chap7:space_C_X} is a complete metric space.
+  \cref{def:chap7:space_C_X} is a complete metric space.
   % Proof Omitted (Uses Thm 7.8 and Thm 7.12)
 \end{theorem}
 
@@ -435,7 +435,7 @@
     (0 \le x \le 2\pi).
   \end{equation}
   By Lebesgue's theorem concerning integration of boundedly
-  convergent sequences (\autoref{thm:11.32} - Note: Reference to Ch
+  convergent sequences (\cref{thm:11.32} - Note: Reference to Ch
   11), \eqref{eq:chap7:sin_diff_sq_limit} implies
   \begin{equation} \label{eq:chap7:sin_int_limit}
     \lim_{k \to \infty} \int_0^{2\pi} (\sin(n_k x) - \sin(n_{k+1}
@@ -467,7 +467,7 @@
   \[ f_n(1/n) = \frac{(1/n)^2}{(1/n)^2 + (1 - n(1/n))^2} =
   \frac{1/n^2}{1/n^2 + 0} = 1 \quad (n=1, 2, 3, \dots), \]
   so that $\sup \abs{f_n(x) - 0} \ge 1$ for all n. By
-  \autoref{thm:chap7:uniform_conv_sup_norm}, the convergence is not
+  \cref{thm:chap7:uniform_conv_sup_norm}, the convergence is not
   uniform, and no subsequence can converge uniformly to 0 on $[0, 1]$.
 \end{example}
 
@@ -572,7 +572,7 @@
   Let $\collection{B}$ be the set of all functions which are limits
   of uniformly convergent sequences of members of $\collection{A}$.
   Then $\collection{B}$ is called the uniform closure of
-  $\collection{A}$. (See \autoref{def:chap7:space_C_X}.)
+  $\collection{A}$. (See \cref{def:chap7:space_C_X}.)
 \end{definition}
 
 % For example, the set of all polynomials is an algebra, and the Weierstrass

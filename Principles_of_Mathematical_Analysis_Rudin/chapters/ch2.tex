@@ -369,13 +369,13 @@
     d(\vect{x}, \vect{y}) = \abs{\vect{x} - \vect{y}} \quad
     (\vect{x}, \vect{y} \in \R^k).
   \end{equation}
-  By \autoref{thm:chap1:norm_inner_product_properties}, the
-  conditions of \autoref{def:chap2:metric_space} are satisfied by
+  By \cref{thm:chap1:norm_inner_product_properties}, the
+  conditions of \cref{def:chap2:metric_space} are satisfied by
   \eqref{eq:chap2:euclidean_distance}.
   It is important to observe that every subset Y of a metric space X
   is a metric space in its own right, with the same distance
   function. For it is clear that if conditions (a) to (c) of
-  \autoref{def:chap2:metric_space} hold for p, q, $r \in X$, they
+  \cref{def:chap2:metric_space} hold for p, q, $r \in X$, they
   also hold if we restrict p, q, r to lie in Y.
   Thus every subset of a euclidean space is a metric space. Other
   examples are the spaces $\mathcal{C}(K)$ and $\mathcal{L}^2(\mu)$,
@@ -456,8 +456,8 @@
     For all points s such that $d(q, s) < h$, we have then
     \[ d(p, s) \le d(p, q) + d(q, s) < (r-h) + h = r, \]
     so that $s \in E$. Thus q is an interior point of E
-    (\autoref{def:chap2:topology_defs}(e)). Since q was arbitrary, E
-    is open (\autoref{def:chap2:topology_defs}(f)).
+    (\cref{def:chap2:topology_defs}(e)). Since q was arbitrary, E
+    is open (\cref{def:chap2:topology_defs}(f)).
   \end{proof}
 \end{theorem}
 
@@ -475,7 +475,7 @@
     numbers is clearly positive, so that $r > 0$.
     The neighborhood $N_r(p)$ contains no point q of E such that $q
     \ne p$. This contradicts the assumption that p is a limit point
-    of E (\autoref{def:chap2:topology_defs}(b)). The contradiction
+    of E (\cref{def:chap2:topology_defs}(b)). The contradiction
     establishes the theorem.
   \end{proof}
 \end{theorem}
@@ -557,7 +557,7 @@
 \begin{example}[Infinite Intersections/Unions] % Example 2.25
   \label{ex:chap2:infinite_intersect_union_counterex}
   In parts (c) and (d) of
-  \autoref{thm:chap2:union_intersect_open_closed}, the finiteness of
+  \cref{thm:chap2:union_intersect_open_closed}, the finiteness of
   the collections is essential. For let $G_n$ be the segment $(-1/n,
   1/n)$ for $n=1, 2, 3, \dots$. Then $G_n$ is an open subset of
   $\R^1$. Put $G = \bigcap_{n=1}^\infty G_n$. Then G consists of a
@@ -593,7 +593,7 @@
   \label{thm:chap2:sup_in_closure}
   Let E be a nonempty set of real numbers which is bounded above. Let
   $y = \sup E$. Then $y \in \overline{E}$. Hence $y \in E$ if E is closed.
-  (Compare this with the examples in \autoref{ex:chap1:sup_inf_examples}.)
+  (Compare this with the examples in \cref{ex:chap1:sup_inf_examples}.)
   % Proof Omitted
 \end{theorem}
 
@@ -603,12 +603,12 @@
   that E is an open subset of X means that to each point $p \in E$
   there is associated a positive number r such that the conditions
   $d(p, q) < r$, $q \in X$ imply that $q \in E$. But we have already
-  observed (\autoref{ex:chap2:metric_space_examples}) that Y is also
+  observed (\cref{ex:chap2:metric_space_examples}) that Y is also
   a metric space, so that our definitions may equally well be made
   within Y. To be quite explicit, let us say that E is open relative
   to Y if to each $p \in E$ there is associated an $r>0$ such that $q
   \in E$ whenever $d(p, q) < r$ and $q \in Y$.
-  \autoref{ex:chap2:set_property_examples}(g) showed that a set may
+  \cref{ex:chap2:set_property_examples}(g) showed that a set may
   be open relative to Y without being an open subset of X. However,
   there is a simple relation between these concepts, which we now state.
 \end{remark}
@@ -647,8 +647,8 @@
   especially in connection with continuity (Chap. 4).
   It is clear that every finite set is compact. The existence of a
   large class of infinite compact sets in $\R^k$ will follow from
-  \autoref{thm:chap2:heine_borel}. % Theorem 2.41
-  We observed earlier (in \autoref{rem:chap2:relative_topology}) that
+  \cref{thm:chap2:heine_borel}. % Theorem 2.41
+  We observed earlier (in \cref{rem:chap2:relative_topology}) that
   if $E \subset Y \subset X$, then E may be open relative to Y
   without being open relative to X. The property of being open thus
   depends on the space in which E is embedded. The same is true of
@@ -656,7 +656,7 @@
   Compactness, however, behaves better, as we shall now see. To
   formulate the next theorem, let us say, temporarily, that K is
   compact relative to X if the requirements of
-  \autoref{def:chap2:compact_set} are met.
+  \cref{def:chap2:compact_set} are met.
 \end{definition}
 
 \begin{theorem}[Compactness is Intrinsic] % Theorem 2.33
@@ -784,9 +784,9 @@
   The set
   \[ P = \bigcap_{n=1}^\infty E_n \]
   is called the Cantor set. P is clearly compact
-  (\autoref{thm:chap2:intersect_closed},
-  \autoref{thm:chap2:closed_subset_compact}), and
-  \autoref{cor:chap2:nested_compact_nonempty} shows that P is not empty.
+  (\cref{thm:chap2:intersect_closed},
+  \cref{thm:chap2:closed_subset_compact}), and
+  \cref{cor:chap2:nested_compact_nonempty} shows that P is not empty.
   No segment of the form $(\frac{3k+1}{3^m}, \frac{3k+2}{3^m})$ can
   be a subset of P. Since every segment $(\alpha, \beta)$ contains
   such a segment if $3^{-m} < \beta - \alpha$, P contains no segment.

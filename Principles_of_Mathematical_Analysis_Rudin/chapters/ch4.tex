@@ -14,14 +14,14 @@
   \label{def:chap4:limit_function}
   Let X and Y be metric spaces; suppose $E \subset X$, $f$ maps E
   into Y, and p is a limit point of E
-  (\autoref{def:chap2:limit_point}). We write $f(x) \to q$ as $x \to p$, or
+  (\cref{def:chap2:limit_point}). We write $f(x) \to q$ as $x \to p$, or
   \[ \lim_{x \to p} f(x) = q \]
   if there is a point $q \in Y$ with the following property: For
   every $\epsilon > 0$ there exists a $\delta > 0$ such that
   \[ d_Y(f(x), q) < \epsilon \]
   for all points $x \in E$ for which $0 < d_X(x, p) < \delta$.
   (The symbols $d_X$ and $d_Y$ refer to the distances in X and Y, respectively.)
-  The limit q is unique if it exists (\autoref{cor:chap4:limit_uniqueness}).
+  The limit q is unique if it exists (\cref{cor:chap4:limit_uniqueness}).
   It should be noted that p need not be a point of E in this
   definition. Moreover, even if $p \in E$, we may have $f(p) \ne
   \lim_{x \to p} f(x)$.
@@ -29,7 +29,7 @@
 
 \begin{theorem}[Limit via Sequences] % Theorem 4.2
   \label{thm:chap4:limit_via_sequences}
-  Let X, Y, E, f, and p be as in \autoref{def:chap4:limit_function}. Then
+  Let X, Y, E, f, and p be as in \cref{def:chap4:limit_function}. Then
   \[ \lim_{x \to p} f(x) = q \]
   if and only if
   \[ \lim_{n \to \infty} f(p_n) = q \]
@@ -55,7 +55,7 @@
   (b) $\lim_{x \to p} (fg)(x) = AB$;
   (c) $\lim_{x \to p} (f/g)(x) = A/B$, if $B \ne 0$.
   (These results also hold in $\R^k$ if Y is $\R^k$; cf.
-  \autoref{thm:chap3:convergence_C_Rk}.)
+  \cref{thm:chap3:convergence_C_Rk}.)
   % Proof Omitted (Uses Thm 4.2 and Thm 3.3)
 \end{theorem}
 
@@ -72,7 +72,7 @@
   If f is continuous at every point of E, then f is said to be continuous on E.
   Note that f has to be defined at p in order to be continuous at p.
   If p is an isolated point of E
-  (\autoref{def:chap2:isolated_point}), then f is automatically
+  (\cref{def:chap2:isolated_point}), then f is automatically
   continuous at p. If p is a limit point of E, then f is continuous
   at p if and only if $\lim_{x \to p} f(x) = f(p)$.
 \end{definition}
@@ -131,7 +131,7 @@
 \begin{theorem}[Continuous Image of Compact Set is Compact] % Theorem 4.9
   \label{thm:chap4:image_compact_is_compact}
   If $\map{f}{X}{Y}$ is a continuous mapping of a compact metric
-  space X (\autoref{def:chap2:compact_set}) into a metric space Y,
+  space X (\cref{def:chap2:compact_set}) into a metric space Y,
   then the image $f(X)$ is compact.
   % Proof Omitted (Uses Thm 4.8 and definition of compactness)
 \end{theorem}
@@ -140,8 +140,8 @@
   \label{cor:chap4:extreme_value_thm}
   If $\map{f}{X}{\R^1}$ is a continuous mapping of a compact metric
   space X into $\R$, then $f(X)$ is closed and bounded
-  (\autoref{thm:chap2:compact_implies_closed},
-  \autoref{thm:chap2:heine_borel}). Thus, there exist points $p, q
+  (\cref{thm:chap2:compact_implies_closed},
+  \cref{thm:chap2:heine_borel}). Thus, there exist points $p, q
   \in X$ such that $f(p) = \sup f(X)$ and $f(q) = \inf f(X)$.
   (That is, f attains its maximum and minimum values on X.)
   % Proof Omitted (Uses Thm 4.9, properties of sup/inf on
@@ -156,7 +156,7 @@
   % 4.17 in Rudin 2nd Ed)
   \label{thm:chap4:continuous_inverse}
   Suppose $\map{f}{X}{Y}$ is a continuous 1-1 mapping
-  (\autoref{def:chap2:image_inverse_onto_1-1}) of a compact metric
+  (\cref{def:chap2:image_inverse_onto_1-1}) of a compact metric
   space X onto a metric space Y. Then the inverse mapping $f^{-1}$
   defined on Y by
   \[ f^{-1}(f(x)) = x \quad (x \in X) \]
@@ -195,7 +195,7 @@
   % Theorem 4.14 (Labeled 4.22 in Rudin 2nd Ed)
   \label{thm:chap4:image_connected_is_connected}
   If $\map{f}{X}{Y}$ is a continuous mapping of a connected metric
-  space X (\autoref{def:chap2:connected_set}) into a metric space Y,
+  space X (\cref{def:chap2:connected_set}) into a metric space Y,
   then $f(X)$ is connected.
   % Proof Omitted
 \end{theorem}
@@ -256,7 +256,7 @@
   Let $\map{f}{(a, b)}{\R}$ be monotonic. Then the set of points of
   $(a, b)$ at which f is discontinuous is at most countable.
   (Specifically, monotonic functions have no discontinuities of the
-  second kind, by \autoref{thm:chap4:monotonic_discont_limits}).
+  second kind, by \cref{thm:chap4:monotonic_discont_limits}).
   % Proof Omitted
 \end{theorem}
 

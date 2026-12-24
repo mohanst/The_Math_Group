@@ -67,7 +67,7 @@
   \label{def:chap6:rs_integral}
   Let $\alpha$ be a monotonically increasing function on $[a, b]$.
   Corresponding to each partition P of $[a, b]$ (as in
-  \autoref{def:chap6:partition_riemann}), we write
+  \cref{def:chap6:partition_riemann}), we write
   \[ \Delta \alpha_i = \alpha(x_i) - \alpha(x_{i-1}). \]
   It is clear that $\Delta \alpha_i \ge 0$. For any real function f
   which is bounded on $[a, b]$ we put
@@ -76,7 +76,7 @@
     \Lsum{P}{f}{\alpha} &= \sum_{i=1}^n m_i \Delta \alpha_i,
   \end{align*}
   where $M_i, m_i$ have the same meaning as in
-  \autoref{def:chap6:partition_riemann}, and we define
+  \cref{def:chap6:partition_riemann}, and we define
   \begin{align}
     \overline{\int_{a}^{b}} f \, d\alpha &= \inf \Usum{P}{f}{\alpha},
     \label{eq:chap6:upper_rs_int} \\
@@ -113,7 +113,7 @@
 
 \begin{theorem}[Refinement Effect on Sums] % Theorem 6.4 from Ch 6 PDF
   \label{thm:chap6:refinement_sums}
-  If $P^*$ is a refinement of P (\autoref{def:chap6:refinement}), then
+  If $P^*$ is a refinement of P (\cref{def:chap6:refinement}), then
   \[ \Lsum{P}{f}{\alpha} \le \Lsum{P^*}{f}{\alpha} \]
   and
   \[ \Usum{P^*}{f}{\alpha} \le \Usum{P}{f}{\alpha}. \]
@@ -333,7 +333,7 @@
   % Proof Omitted (Relates partitions P of [a,b] to partitions Q of
   % [A,B] via phi)
   (Special case: If $\alpha(x)=x$ and $\psi' \in \mathcal{R}$ on $[A,
-    B]$, applying \autoref{thm:chap6:rs_vs_riemann} gives the standard
+    B]$, applying \cref{thm:chap6:rs_vs_riemann} gives the standard
     change of variables formula: $\int_a^b f(x) \, dx = \int_A^B
   f(\psi(y))\psi'(y) \, dy$.)
 \end{theorem}

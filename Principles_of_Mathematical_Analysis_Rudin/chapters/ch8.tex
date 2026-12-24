@@ -53,7 +53,7 @@
 \begin{corollary}[Higher Derivatives, Coefficients] % Corollary to
   % 8.1 from Ch 8 PDF
   \label{cor:chap8:ps_coeffs}
-  Under the hypotheses of \autoref{thm:chap8:power_series_props}, f
+  Under the hypotheses of \cref{thm:chap8:power_series_props}, f
   has derivatives of all orders in $(-R, R)$, which are given by
   \begin{equation} \label{eq:chap8:ps_higher_deriv}
     f^{(k)}(x) = \sum_{n=k}^\infty n(n-1)\dots(n-k+1) c_n x^{n-k}.
@@ -150,7 +150,7 @@ We define
 \end{equation}
 The ratio test shows that this series converges for every complex z.
 Applying multiplication of absolutely convergent series
-(\autoref{thm:chap3:mertens_cauchy_product} applied appropriately or
+(\cref{thm:chap3:mertens_cauchy_product} applied appropriately or
   direct multiplication argument from text referencing Thm 3.50 in 2nd
 Ed / 3.47 in 3rd Ed), we obtain the important addition formula
 \begin{equation} \label{eq:chap8:exp_add_formula}
@@ -159,7 +159,7 @@ Ed / 3.47 in 3rd Ed), we obtain the important addition formula
 One consequence is $E(z)E(-z) = E(0) = 1$, which shows that $E(z) \ne
 0$ for all z.
 Let $e = E(1)$ (this is the number from
-\autoref{def:chap3:e_definition}). Iteration of
+\cref{def:chap3:e_definition}). Iteration of
 \eqref{eq:chap8:exp_add_formula} gives $E(n) = e^n$ for positive
 integers n. This extends to rational p, $E(p) = e^p$.
 We now define, for any real x,
@@ -167,7 +167,7 @@ We now define, for any real x,
   e^x = E(x).
 \end{equation}
 This is the exponential function. It satisfies $E'(x) = E(x)$ (from
-\eqref{eq:chap8:exp_def_series} and \autoref{thm:chap8:power_series_props}).
+\eqref{eq:chap8:exp_def_series} and \cref{thm:chap8:power_series_props}).
 
 \begin{theorem}[Properties of the Exponential Function] % Theorem 8.6
   % from Ch 8 PDF
@@ -194,14 +194,14 @@ or, equivalently, by
   L(E(x)) = x \quad (x \text{ real}).
 \end{equation}
 Differentiating \eqref{eq:chap8:log_def_2} using the chain rule
-(\autoref{thm:chap5:chain_rule}) gives $L'(E(x)) \cdot E'(x) = 1$.
+(\cref{thm:chap5:chain_rule}) gives $L'(E(x)) \cdot E'(x) = 1$.
 Since $E'(x) = E(x)$, we have $L'(E(x)) \cdot E(x) = 1$. Writing $y =
 E(x)$, this gives us
 \begin{equation} \label{eq:chap8:log_deriv}
   L'(y) = \frac{1}{y} \quad (y > 0).
 \end{equation}
 Since $E(0)=1$, we have $L(1)=0$. By \eqref{eq:chap8:log_deriv} and
-the Fundamental Theorem of Calculus (\autoref{thm:chap6:ftc2}),
+the Fundamental Theorem of Calculus (\cref{thm:chap6:ftc2}),
 \begin{equation} \label{eq:chap8:log_integral_def}
   L(y) = \int_1^y \frac{dx}{x}.
 \end{equation}
@@ -432,7 +432,7 @@ hence
     s_n(x) = \sum_{m=1}^n c_m \phi_m(x)
   \end{equation}
   be the nth partial sum of the Fourier series of f
-  (\autoref{eq:chap8:gen_fourier_series}), and suppose
+  (\cref{eq:chap8:gen_fourier_series}), and suppose
   \begin{equation} \label{eq:chap8:gen_trig_poly}
     t_n(x) = \sum_{m=1}^n \gamma_m \phi_m(x).
   \end{equation}
@@ -478,8 +478,8 @@ hence
     s_N(x) = s_N(f; x) = \sum_{n=-N}^N c_n e^{inx}
   \end{equation}
   is the Nth partial sum of the Fourier series of f. The inequality
-  derived in the proof of \autoref{thm:chap8:best_mean_sq_approx} (or
-  \autoref{thm:chap8:bessels_inequality}) now takes the form
+  derived in the proof of \cref{thm:chap8:best_mean_sq_approx} (or
+  \cref{thm:chap8:bessels_inequality}) now takes the form
   \begin{equation} \label{eq:chap8:trig_partial_sum_norm}
     \frac{1}{2\pi} \int_{-\pi}^{\pi} \abs{s_N(x)}^2 \, dx =
     \sum_{n=-N}^N \abs{c_n}^2 \le \frac{1}{2\pi} \int_{-\pi}^{\pi}
@@ -533,7 +533,7 @@ hence
   (Formulation: If $f(t) = g(t)$ for all t in some neighborhood of x,
     then $s_N(f; x) - s_N(g; x) = s_N(f-g; x) \to 0$ as $N \to \infty$.
     This shows convergence behavior depends only on local values,
-  contrasting with power series \autoref{thm:chap8:ps_uniqueness}).
+  contrasting with power series \cref{thm:chap8:ps_uniqueness}).
 \end{corollary}
 
 % --- End of content chunk ---
@@ -677,7 +677,7 @@ hence
     \Gamma(x) = \frac{2^{x-1}}{\sqrt{\pi}}
     \Gamma\left(\frac{x}{2}\right) \Gamma\left(\frac{x+1}{2}\right)
   \end{equation}
-  follows directly from \autoref{thm:chap8:bohr_mollerup}.
+  follows directly from \cref{thm:chap8:bohr_mollerup}.
 \end{remark}
 
 \begin{remark}[Stirling's Formula] % Remark 8.22 from Ch 8 PDF

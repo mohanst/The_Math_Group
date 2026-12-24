@@ -24,7 +24,7 @@
 \begin{theorem}[Differentiability implies Continuity] % Theorem 5.2
   \label{thm:chap5:diff_implies_cont}
   Let $\map{f}{(a, b)}{\R}$. If f is differentiable at a point $x \in
-  (a, b)$, then f is continuous at x (\autoref{def:chap4:continuity}).
+  (a, b)$, then f is continuous at x (\cref{def:chap4:continuity}).
   % Proof Omitted
 \end{theorem}
 
@@ -49,10 +49,10 @@
   \label{ex:chap5:derivative_xn}
   If $f(x) = x^n$ where n is a positive integer, then $f'(x) =
   nx^{n-1}$. This can be shown by induction using
-  \autoref{thm:chap5:derivative_algebra}(b) starting from $f(x)=x$
+  \cref{thm:chap5:derivative_algebra}(b) starting from $f(x)=x$
   (where $f'(x)=1$) or directly from the definition. For $n=0$,
   $f(x)=1$, $f'(x)=0$. For negative integers n, the result follows
-  from \autoref{thm:chap5:derivative_algebra}(c). For rational n=p/q,
+  from \cref{thm:chap5:derivative_algebra}(c). For rational n=p/q,
   $f(x)=x^{p/q}$, we can use implicit differentiation or the chain
   rule (if $y=x^{p/q}$, $y^q=x^p$).
 \end{example}
@@ -81,7 +81,7 @@
   \end{cases} \]
   Then $f'(x)$ exists for all x, but $f'$ is not continuous at $x=0$.
   For $x \ne 0$, $f'(x) = 2x \sin(1/x) - \cos(1/x)$ by
-  \autoref{thm:chap5:derivative_algebra} and \autoref{thm:chap5:chain_rule}.
+  \cref{thm:chap5:derivative_algebra} and \cref{thm:chap5:chain_rule}.
   At $x=0$, we look at the limit of $\frac{f(t)-f(0)}{t-0} =
   \frac{t^2 \sin(1/t)}{t} = t \sin(1/t)$. Since $\abs{t \sin(1/t)}
   \le \abs{t}$, this limit is 0 as $t \to 0$. Thus $f'(0)=0$.
@@ -152,7 +152,7 @@
   A similar result holds if $f'(a) > f'(b)$.
   (Corollary: If f is differentiable on $[a, b]$, then $f'$ cannot
     have any simple discontinuities
-  (\autoref{def:chap4:discontinuity_types}) on $[a, b]$.)
+  (\cref{def:chap4:discontinuity_types}) on $[a, b]$.)
   % Proof Omitted
 \end{theorem}
 
@@ -204,7 +204,7 @@
   Then there exists a point x between $\alpha$ and $\beta$ such that
   \[ f(\beta) = P(\beta) + \frac{f^{(n)}(x)}{n!} (\beta - \alpha)^n. \]
   (For n=1, this is just the Mean Value Theorem
-    \autoref{thm:chap5:lagrange_mvt}. P(t) is the Taylor polynomial of
+    \cref{thm:chap5:lagrange_mvt}. P(t) is the Taylor polynomial of
   degree n-1 for f about $\alpha$.)
   % Proof Omitted (Applies Rolle's Thm / Thm 5.8 to a helper function)
 \end{theorem}
@@ -228,8 +228,8 @@
   $\vect{f}'(x)$ exists for every $x \in [a, b]$, we say $\vect{f}$
   is differentiable on $[a, b]$.
   (If $\vect{f}(t) = (f_1(t), \dots, f_k(t))$, it follows from
-    \autoref{thm:chap3:convergence_components} and
-    \autoref{thm:chap4:cont_vector_coords} that $\vect{f}'(x)$ exists
+    \cref{thm:chap3:convergence_components} and
+    \cref{thm:chap4:cont_vector_coords} that $\vect{f}'(x)$ exists
   if and only if $f'_j(x)$ exists for $j=1, \dots, k$.)
 \end{definition}
 
